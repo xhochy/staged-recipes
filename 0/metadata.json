@@ -1,0 +1,44 @@
+{
+  "cli_version": "dev",
+  "checkpoint_id": "01MA2BPEVP8XV93MQCR700KQC2",
+  "session_id": "01a284ba-0fec-75b9-a169-d9c7d902b206",
+  "strategy": "manual-commit",
+  "created_at": "2026-12-17T15:59:52.89124763Z",
+  "branch": "tnz",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "recipes/tnz/recipe.yaml"
+  ],
+  "agent": "Pi",
+  "model": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast",
+  "turn_id": "853d267b4b05",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 146585,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 979148,
+    "output_tokens": 13414,
+    "api_call_count": 38
+  },
+  "session_token_usage": {
+    "input_tokens": 146585,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 979148,
+    "output_tokens": 13414,
+    "api_call_count": 38
+  },
+  "redaction": {
+    "replacements": 0,
+    "layers": {
+      "betterleaks": 0,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 0,
+      "credentialed_uri": 0,
+      "entropy": 0,
+      "key_context": 0,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  }
+}

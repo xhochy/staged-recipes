@@ -1,0 +1,1 @@
+Use the conda-forge skill to make a conda package for the pypi package tnz, you probably need to use the upstream https://github.com/IBM/tnz as there is no sdist on PyPI

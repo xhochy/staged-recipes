@@ -1,0 +1,1 @@
+Please make conda builds for https://github.com/SDL-Hercules-390/hyperion using the conda-forge skill. Call the package hercules-hyperion to not conflict with the existing hyperion one
